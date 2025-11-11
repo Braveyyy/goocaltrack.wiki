@@ -16,7 +16,7 @@ feats: credential authorization, base timer logic, create event via Google Calen
 # DAY THREE
 > create-study-event.py
 
-created variables and separated main into corresponding functions
+main() - created variables and separated main into corresponding functions
 
 > main.py
 
