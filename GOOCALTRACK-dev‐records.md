@@ -13,4 +13,12 @@ implemented main() - allows users to create calendar events that span however lo
 
 feats: credential authorization, base timer logic, create event via Google Calendar API
 
+# DAY THREE
+> create-study-event.py
+
+created variables and separated main into corresponding functions
+
+> main.py
+
+began UI creation using nicegui library
 
